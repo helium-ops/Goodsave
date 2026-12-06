@@ -5,14 +5,14 @@ import Logo from '../assets/Dark logo.png'
 const Auth = () => {
   return (
     <main className='w-full min-h-screen flex justify-center lg:justify-start items-center lg:items-center flex-col lg:flex-row'>
-    <section className='h-[15vh] w-full lg:h-screen lg:w-[64.88%] flex justify-between items-start flex-col py-5 px-9 flex-col'
+    <section className='h-[16vh] w-full lg:h-screen lg:w-[64.88%] flex justify-between items-start flex-col py-5 px-9 flex-col'
     style={{background: `url("${Bg}") center/cover`}}>
       <header className='hidden lg:flex lg:justify-start lg:items-center w-full'>
       <img src={Logo} alt="Goodsave logo" />
       </header>
-      <footer className='hidden lg:flex lg:justify-start lg:items-start w-full py-5 px-9 flex-col gap-1'>
+      <footer className='hidden lg:flex lg:justify-start lg:items-start w-full py-5 px-9 flex-col gap-0.5'>
         <h1 className='font-inter font-bold text-3xl xl:text-4xl text-white'>Your gateway to financial ease</h1>
-        <h3 className='font-manrope font-semibold text-[#c4b3b3] text-lg xl:text-xl'>Continue at your own velocity.</h3>
+        <h3 className='font-manrope font-semibold text-[#c4b3b3] text-md xl:text-lg'>Continue at your own velocity.</h3>
       </footer>
     </section>
     <section className='bg-whiteSurface h-[85vh] lg:h-screen w-full lg:w-[35.12%] flex justify-center items-center flex-col gap-4'>
