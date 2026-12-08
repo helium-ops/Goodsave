@@ -3,6 +3,7 @@ import { BrowserRouter, Route, Routes, useNavigate } from 'react-router-dom'
 import { Toaster } from 'react-hot-toast'
 import AuthProvider, { useAuth } from "./context/AuthProvider"
 import Auth from "./pages/Auth"
+import Home from "./pages/Home";
 
 function Container(){
   const { currentUser, users } = useAuth();
@@ -18,6 +19,7 @@ function Container(){
   <Toaster position='top-right'/>
     <Routes>
     <Route path="/auth" element={<Auth/>}/>
+    <Route path='/' element={<Home/>}/>
     </Routes>
     </>
   )
