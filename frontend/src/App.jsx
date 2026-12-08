@@ -5,7 +5,7 @@ import AuthProvider, { useAuth } from "./context/AuthProvider"
 import Auth from "./pages/Auth"
 
 function Container(){
-  const { currentUser } = useAuth();
+  const { currentUser, users } = useAuth();
   const navigate = useNavigate();
   useEffect(()=>{
     if(currentUser === null){

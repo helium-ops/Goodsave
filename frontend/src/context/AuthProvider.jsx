@@ -4,14 +4,21 @@ const AuthContext = createContext(null);
 
 const AuthProvider = ({ children }) => {
   const [users, setUsers] = useState(() => {
-    return JSON.parse(localStorage.getItem('users') ?? '[]')
+    try{
+      const targettedUsers = JSON.parse(localStorage.getItem('users'));
+      if(targettedUsers === null)return [];
+      return targettedUsers;
+    } catch{
+      const targettedUsers = [];
+      return targettedUsers;
+    }
   });
-  console.log(users)
   const [currentUser, setCurrentUser] = useState(() => {
     try {
       const targettedUser = users.find(
-        (user) => user.email === localStorage.getItem("currentUser"),
+        (user) => user.email === localStorage.getItem("currentUser")
       );
+      if(!targettedUser) return null;
       return targettedUser;
     } catch {
       return null;
@@ -35,7 +42,6 @@ const AuthProvider = ({ children }) => {
     
   }
   function login(email, password){
-    if(!users)return;
     const user = users.find((user)=>user.email === email && user.password === password);
     if(!user){
         toast.error('Wrong username or password!')
