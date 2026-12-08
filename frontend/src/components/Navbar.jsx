@@ -47,8 +47,8 @@ const Navbar = () => {
         </Link>
        </nav>
        </section>
-       <footer className=' px-3 flex justify-between items-center h-[10vh] border-t border-white w-full min-h-[8vh] h-[10vh] md:pb-2'><div className='flex justify-center items-center gap-2'>
-       <p className='font-bold font-manrope px-3 py-2 text-[10px] bg-blue-500 text-white rounded-full'>{currentUser.email[0].toUpperCase()}</p>
+       <footer className=' px-3 flex justify-between items-center h-[10vh] border-t border-whiteBorder w-full min-h-[8vh] h-[10vh] md:pb-2'><div className='flex justify-center items-center gap-2'>
+       <p className='font-bold font-manrope px-[1.5vh] md:px-[2.2vh] py-2 text-[10px] bg-blue-500 text-white rounded-full'>{currentUser.email[0].toUpperCase()}</p>
        <p className='text-[12px] font-bold font-manrope'>{currentUser.email}</p>
        </div>
        <button><BsThreeDotsVertical size={16}/></button>
@@ -83,8 +83,8 @@ const Navbar = () => {
         </Link>
        </nav>
     </section>
-    <footer className=' px-3 flex justify-between items-center h-[11vh] border-t border-white w-full min-h-[8vh] md:pb-2'><div className='flex justify-center items-center gap-2'>
-       <p className='font-bold font-manrope px-3 py-2 text-[10px] bg-blue-500 text-white rounded-full'>{currentUser.email[0].toUpperCase()}</p>
+    <footer className=' px-3 flex justify-between items-center h-[11vh] border-t border-whiteBorder w-full min-h-[8vh] md:pb-2'><div className='flex justify-center items-center gap-2'>
+       <p className='font-bold font-manrope px-[2.2vh] py-2 text-[10px] bg-blue-500 text-white rounded-full'>{currentUser.email[0].toUpperCase()}</p>
        <p className='text-[12px] font-bold font-manrope'>{currentUser.email}</p>
        </div>
        <button><BsThreeDotsVertical size={16}/></button>
