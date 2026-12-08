@@ -5,7 +5,7 @@ import Navbar from '../components/Navbar';
 const Home = () => {
   const { currentUser } = useAuth();
   return (
-    <main className='min-h-screen w-full flex justify-start items-center flex-col'>
+    <main className='min-h-screen w-full flex justify-start items-center flex-col lg:flex-row'>
       <Navbar/>
     </main>
   )
