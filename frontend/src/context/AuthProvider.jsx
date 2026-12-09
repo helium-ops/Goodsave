@@ -31,7 +31,8 @@ const AuthProvider = ({ children }) => {
         id: crypto.randomUUID(),
         financialGoals: [],
         transactions: [],
-        budgets: []
+        budgets: [],
+        balance: null
     }
     const updatedUsers = [...users, newUser];
     setCurrentUser(newUser);

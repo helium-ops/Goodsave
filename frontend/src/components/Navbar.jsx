@@ -48,19 +48,19 @@ const Navbar = () => {
        </nav>
        </section>
        <footer className=' px-3 flex justify-between items-center h-[10vh] border-t border-whiteBorder w-full min-h-[8vh] h-[10vh] md:pb-2'><div className='flex justify-center items-center gap-2'>
-       <p className='font-bold font-manrope px-[1.5vh] md:px-[2.2vh] py-2 text-[10px] bg-blue-500 text-white rounded-full'>{currentUser.email[0].toUpperCase()}</p>
-       <p className='text-[12px] font-bold font-manrope'>{currentUser.email}</p>
+       <p className='font-bold font-manrope px-[1.2vh] sm:px-[1.3vh] md:px-[1.5vh] py-2 text-[10px] sm:text-[12.5px] md:text-[15px] bg-blue-500 text-white rounded-full'>{currentUser.email[0].toUpperCase()}</p>
+       <p className='text-[12px] md:text-[15px] font-extrabold font-manrope'>{currentUser.email.split('@')[0].replace(/[0-9]/g, '').toUpperCase().substr(0, 4, 7)}</p>
        </div>
        <button><BsThreeDotsVertical size={16}/></button>
        </footer>
       </aside>
      )}
     </header>
-    <aside className='hidden min-h-screen bg-whiteSurface lg:flex justify-between items-center flex-col w-[20%] border-r border-whiteBorder outline-none'>
-      <section className='flex justify-between items-start flex-col gap-6 p-3'>
+    <aside className='hidden min-h-screen bg-whiteSurface lg:flex justify-between items-center flex-col w-[20%] xl:w-[17%] border-r border-whiteBorder outline-none'>
+      <section className='flex justify-between items-start flex-col gap-6 p-3 xl:p-3'>
       
-    <img src={LightLogo} alt="" className='w-[85%]'/>
-    <nav className='flex justify-start items-start flex-col gap-4 pl-3'>
+    <img src={LightLogo} alt="" className='w-[85%] xl:mr-3'/>
+    <nav className='flex justify-start items-start flex-col gap-4 pl-3 xl:pl-1'>
         <Link className='flex justify-center items-center gap-2'>
           <img src={DashboardImage} alt="" className='h-5'/>
           <h1 className='font-semibold font-manrope text-sm'>Dashboard</h1>
@@ -84,8 +84,8 @@ const Navbar = () => {
        </nav>
     </section>
     <footer className=' px-3 flex justify-between items-center h-[11vh] border-t border-whiteBorder w-full min-h-[8vh] md:pb-2'><div className='flex justify-center items-center gap-2'>
-       <p className='font-bold font-manrope px-[2.2vh] py-2 text-[10px] bg-blue-500 text-white rounded-full'>{currentUser.email[0].toUpperCase()}</p>
-       <p className='text-[12px] font-bold font-manrope'>{currentUser.email}</p>
+       <p className='font-bold font-manrope px-[2.2vh] xl:px-[1.6vh] py-2 text-[10px] bg-blue-500 text-white rounded-full'>{currentUser.email[0].toUpperCase()}</p>
+       <p className='text-[12px] font-extrabold font-manrope'>{currentUser.email.split('@')[0].replace(/[0-9]/g, '').toUpperCase().substr(0, 4, 7)}</p>
        </div>
        <button><BsThreeDotsVertical size={16}/></button>
        </footer>
