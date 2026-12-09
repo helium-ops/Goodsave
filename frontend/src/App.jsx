@@ -12,14 +12,14 @@ function Container(){
     if(currentUser === null){
       navigate('/auth');
     } else {
-      navigate('/');
+      navigate('/dashboard');
     }
   }, [currentUser])
   return(<>
   <Toaster position='top-right'/>
     <Routes>
     <Route path="/auth" element={<Auth/>}/>
-    <Route path='/' element={<Home/>}/>
+    <Route path='/dashboard' element={<Home/>}/>
     </Routes>
     </>
   )
