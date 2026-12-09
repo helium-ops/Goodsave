@@ -17,7 +17,7 @@ const Navbar = () => {
   const { currentUser } = useAuth();
   const [navbarOpen, setNavbarOpen] = useState(true);
   return (<>
-    <header className='px-5 lg:hidden bg-whiteSurface flex justify-start items-center gap-2 w-full h-[7.8vh]'>
+    <header className='mt-18 lg:mt-0 px-5 lg:hidden bg-whiteSurface flex justify-start items-center gap-2 w-full h-[7.8vh]'>
       <button className='hover:bg-white p-2 rounded-full' onClick={()=>setNavbarOpen(true)}><LuMenu size={30} strokeWidth={2.5} /></button>
      <img src={LightLogo} alt="" className='w-[15vh] sm:w-[16vh] md:w-[18vh]'/>
      {navbarOpen === true && (
